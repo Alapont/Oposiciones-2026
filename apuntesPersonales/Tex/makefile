@@ -1,7 +1,7 @@
 build: clean compile
 
 clean:
-	-rm main.aux main.dvi main.log main.out main.pdf main.toc main.fdb_latekm main.synctec.gz
+	-rm Oposiciones.aux Oposiciones.dvi Oposiciones.log Oposiciones.out Oposiciones.pdf Oposiciones.toc Oposiciones.fdb_latekm Oposiciones.synctec.gz
 
 compile:
-	pdflatex main.tex
+	pdflatex Oposiciones.tex
